@@ -16,7 +16,6 @@ FitMirror is a Vite + React app that lets you:
 Powered by Google’s Gemini image generation APIs.
 
 ## Tech stack
-
 - Vite, React 19, TypeScript 5
 - Framer Motion (animations)
 - Tailwind CSS (CDN)
